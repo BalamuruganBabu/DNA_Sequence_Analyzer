@@ -1,0 +1,6 @@
+DNA Sequence Analysis Results
+--------------------------------
+Length: 39
+Nucleotide Count: {'A': 9, 'T': 8, 'G': 14, 'C': 8}
+GC Content: 56.41%
+Protein Sequence: MAIVMGR*KGAR*
